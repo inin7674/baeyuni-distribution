@@ -1,5 +1,6 @@
 {
   "serverName": "유니버스 서버",
+  "displayName": "유니버스 서버",
   "serverId": "baeyuni",
   "distributionUrl": "https://inin7674.github.io/baeyuni-distribution/distribution.json",
   "minecraftVersion": "1.21.1",
@@ -303,5 +304,5 @@
     ]
   },
   "baseUrl": "https://inin7674.github.io/baeyuni-distribution/",
-  "generatedAt": "2026-07-06T13:22:14.197Z"
+  "generatedAt": "2026-07-06T13:23:00.853Z"
 }
