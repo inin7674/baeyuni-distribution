@@ -5,7 +5,7 @@
       "id": "baeyuni",
       "name": "유니버스 서버",
       "description": "유니버스 서버 공식 모드팩",
-      "icon": "",
+      "icon": "https://inin7674.github.io/baeyuni-distribution/files/icon.png",
       "version": "1.0.0",
       "address": "universe.mcv.kr:25565",
       "autoconnect": true,
