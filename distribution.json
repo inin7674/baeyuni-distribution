@@ -5,7 +5,7 @@
       "id": "baeyuni",
       "name": "유니버스 서버",
       "description": "유니버스 서버 공식 모드팩",
-      "icon": "https://inin7674.github.io/baeyuni-distribution/files/icon.png",
+      "icon": "",
       "version": "1.0.0",
       "address": "universe.mcv.kr:25565",
       "autoconnect": true,
@@ -609,6 +609,17 @@
             "MD5": "6020504261aaa08ad6a018031c1f297e",
             "path": "mods/journeymap-neoforge-1.21.1-6.0.0-beta.66.jar",
             "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/journeymap-neoforge-1.21.1-6.0.0-beta.66.jar"
+          }
+        },
+        {
+          "id": "koreannicknameneoforge-1.0.0",
+          "name": "KoreanNicknameNeoForge-1.0.0.jar",
+          "type": "File",
+          "artifact": {
+            "size": 23685,
+            "MD5": "7f8bb7080c0764677c54c8bea118a3eb",
+            "path": "mods/KoreanNicknameNeoForge-1.0.0.jar",
+            "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/KoreanNicknameNeoForge-1.0.0.jar"
           }
         },
         {
