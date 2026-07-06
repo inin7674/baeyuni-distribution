@@ -1,0 +1,306 @@
+{
+  "serverName": "배유니 서버",
+  "serverId": "baeyuni",
+  "minecraftVersion": "1.21.1",
+  "loader": {
+    "type": "neoforge",
+    "version": "21.1.228"
+  },
+  "connection": {
+    "host": "universe.mcv.kr",
+    "port": 25565
+  },
+  "modules": [
+    {
+      "id": "chandev-dialogue-neoforge-0.1.0",
+      "name": "chandev-dialogue-neoforge-0.1.0.jar",
+      "type": "NeoForgeMod",
+      "loader": "neoforge",
+      "required": true,
+      "file": "chandev-dialogue-neoforge-0.1.0.jar",
+      "path": "mods/chandev-dialogue-neoforge-0.1.0.jar",
+      "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/chandev-dialogue-neoforge-0.1.0.jar",
+      "size": 141598,
+      "md5": "8f5f9c80036dcda83e2bb5d4c3c29162",
+      "sha256": "8b285db3c5327238027ef73665a2d32915eb0479a65d9b50525591646e45808f",
+      "artifact": {
+        "size": 141598,
+        "MD5": "8f5f9c80036dcda83e2bb5d4c3c29162",
+        "path": "mods/chandev-dialogue-neoforge-0.1.0.jar",
+        "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/chandev-dialogue-neoforge-0.1.0.jar"
+      }
+    },
+    {
+      "id": "custominventory-0.1.0",
+      "name": "custominventory-0.1.0.jar",
+      "type": "NeoForgeMod",
+      "loader": "neoforge",
+      "required": true,
+      "file": "custominventory-0.1.0.jar",
+      "path": "mods/custominventory-0.1.0.jar",
+      "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/custominventory-0.1.0.jar",
+      "size": 3988784,
+      "md5": "fe5b9bf98b16e6d4052de715b64a1f65",
+      "sha256": "a54cdf036fa82ae64003de9359ba4eafcd2c07cede647aab82b31b6c32246022",
+      "artifact": {
+        "size": 3988784,
+        "MD5": "fe5b9bf98b16e6d4052de715b64a1f65",
+        "path": "mods/custominventory-0.1.0.jar",
+        "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/custominventory-0.1.0.jar"
+      }
+    },
+    {
+      "id": "iris-neoforge-1.8.12-mc1.21.1",
+      "name": "iris-neoforge-1.8.12+mc1.21.1.jar",
+      "type": "NeoForgeMod",
+      "loader": "neoforge",
+      "required": true,
+      "file": "iris-neoforge-1.8.12+mc1.21.1.jar",
+      "path": "mods/iris-neoforge-1.8.12+mc1.21.1.jar",
+      "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/iris-neoforge-1.8.12+mc1.21.1.jar",
+      "size": 2438548,
+      "md5": "6c1122aa7c2b1a4f24831e394c5b513f",
+      "sha256": "3e3f94d2d5cdcb8145c4385d521974aa2d8669b2cc212351f70cf06488182e83",
+      "artifact": {
+        "size": 2438548,
+        "MD5": "6c1122aa7c2b1a4f24831e394c5b513f",
+        "path": "mods/iris-neoforge-1.8.12+mc1.21.1.jar",
+        "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/iris-neoforge-1.8.12+mc1.21.1.jar"
+      }
+    },
+    {
+      "id": "jei-1.21.1-neoforge-19.27.0.340",
+      "name": "jei-1.21.1-neoforge-19.27.0.340.jar",
+      "type": "NeoForgeMod",
+      "loader": "neoforge",
+      "required": true,
+      "file": "jei-1.21.1-neoforge-19.27.0.340.jar",
+      "path": "mods/jei-1.21.1-neoforge-19.27.0.340.jar",
+      "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/jei-1.21.1-neoforge-19.27.0.340.jar",
+      "size": 1529391,
+      "md5": "6c7cf71d0f92c30d2e8e0cf3fd94a8bf",
+      "sha256": "8aaf547432f1b4958239b036356b910692fe40f858c3073d996f56bbf7c99826",
+      "artifact": {
+        "size": 1529391,
+        "MD5": "6c7cf71d0f92c30d2e8e0cf3fd94a8bf",
+        "path": "mods/jei-1.21.1-neoforge-19.27.0.340.jar",
+        "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/jei-1.21.1-neoforge-19.27.0.340.jar"
+      }
+    },
+    {
+      "id": "journeymap-neoforge-1.21.1-6.0.0-beta.66",
+      "name": "journeymap-neoforge-1.21.1-6.0.0-beta.66.jar",
+      "type": "NeoForgeMod",
+      "loader": "neoforge",
+      "required": true,
+      "file": "journeymap-neoforge-1.21.1-6.0.0-beta.66.jar",
+      "path": "mods/journeymap-neoforge-1.21.1-6.0.0-beta.66.jar",
+      "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/journeymap-neoforge-1.21.1-6.0.0-beta.66.jar",
+      "size": 3666530,
+      "md5": "6020504261aaa08ad6a018031c1f297e",
+      "sha256": "cbb076cf913962683a9b74b1865dddcc94f13c1a24916a19052f6dd504df4e4b",
+      "artifact": {
+        "size": 3666530,
+        "MD5": "6020504261aaa08ad6a018031c1f297e",
+        "path": "mods/journeymap-neoforge-1.21.1-6.0.0-beta.66.jar",
+        "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/journeymap-neoforge-1.21.1-6.0.0-beta.66.jar"
+      }
+    },
+    {
+      "id": "koreanpatch-neoforge-1.9.5-mc1.21",
+      "name": "koreanpatch-neoforge-1.9.5+mc1.21.jar",
+      "type": "NeoForgeMod",
+      "loader": "neoforge",
+      "required": true,
+      "file": "koreanpatch-neoforge-1.9.5+mc1.21.jar",
+      "path": "mods/koreanpatch-neoforge-1.9.5+mc1.21.jar",
+      "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/koreanpatch-neoforge-1.9.5+mc1.21.jar",
+      "size": 310970,
+      "md5": "dce947c251851ba71f60d8d71c859160",
+      "sha256": "687a07d0f7b07c05a89d46a9898195bf623f41092626b6cce744faea6effe79a",
+      "artifact": {
+        "size": 310970,
+        "MD5": "dce947c251851ba71f60d8d71c859160",
+        "path": "mods/koreanpatch-neoforge-1.9.5+mc1.21.jar",
+        "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/koreanpatch-neoforge-1.9.5+mc1.21.jar"
+      }
+    },
+    {
+      "id": "randomenchantclientneoforge-1.0.0-snapshot",
+      "name": "RandomEnchantClientNeoForge-1.0.0-SNAPSHOT.jar",
+      "type": "NeoForgeMod",
+      "loader": "neoforge",
+      "required": true,
+      "file": "RandomEnchantClientNeoForge-1.0.0-SNAPSHOT.jar",
+      "path": "mods/RandomEnchantClientNeoForge-1.0.0-SNAPSHOT.jar",
+      "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/RandomEnchantClientNeoForge-1.0.0-SNAPSHOT.jar",
+      "size": 4055563,
+      "md5": "8fb53d10cd628b9ca5b9846a0db60060",
+      "sha256": "fc8381b4b4b30d1bf13760f45a2e94b58134c86cb9bd60566be82a21c562370b",
+      "artifact": {
+        "size": 4055563,
+        "MD5": "8fb53d10cd628b9ca5b9846a0db60060",
+        "path": "mods/RandomEnchantClientNeoForge-1.0.0-SNAPSHOT.jar",
+        "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/RandomEnchantClientNeoForge-1.0.0-SNAPSHOT.jar"
+      }
+    },
+    {
+      "id": "reeses-sodium-options-neoforge-1.8.3-mc1.21.4",
+      "name": "reeses-sodium-options-neoforge-1.8.3+mc1.21.4.jar",
+      "type": "NeoForgeMod",
+      "loader": "neoforge",
+      "required": true,
+      "file": "reeses-sodium-options-neoforge-1.8.3+mc1.21.4.jar",
+      "path": "mods/reeses-sodium-options-neoforge-1.8.3+mc1.21.4.jar",
+      "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/reeses-sodium-options-neoforge-1.8.3+mc1.21.4.jar",
+      "size": 78451,
+      "md5": "f3a0d7f31993d6f34e90f816f82cbcaf",
+      "sha256": "e00e960f9cae9ea411429fadaa48e2d778f8064667cf6aaee7ce88332813b0bf",
+      "artifact": {
+        "size": 78451,
+        "MD5": "f3a0d7f31993d6f34e90f816f82cbcaf",
+        "path": "mods/reeses-sodium-options-neoforge-1.8.3+mc1.21.4.jar",
+        "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/reeses-sodium-options-neoforge-1.8.3+mc1.21.4.jar"
+      }
+    },
+    {
+      "id": "sodium-neoforge-0.6.13-mc1.21.1",
+      "name": "sodium-neoforge-0.6.13+mc1.21.1.jar",
+      "type": "NeoForgeMod",
+      "loader": "neoforge",
+      "required": true,
+      "file": "sodium-neoforge-0.6.13+mc1.21.1.jar",
+      "path": "mods/sodium-neoforge-0.6.13+mc1.21.1.jar",
+      "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/sodium-neoforge-0.6.13+mc1.21.1.jar",
+      "size": 1162994,
+      "md5": "e5018c782d851fea76be0205b7616e5d",
+      "sha256": "7acd7af2ef75ec883a6872c17494ead65e38025151eb08a1d60e36d34377f403",
+      "artifact": {
+        "size": 1162994,
+        "MD5": "e5018c782d851fea76be0205b7616e5d",
+        "path": "mods/sodium-neoforge-0.6.13+mc1.21.1.jar",
+        "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/sodium-neoforge-0.6.13+mc1.21.1.jar"
+      }
+    },
+    {
+      "id": "sodiumextras-neoforge-1.0.8-1.21.1",
+      "name": "sodiumextras-neoforge-1.0.8-1.21.1.jar",
+      "type": "NeoForgeMod",
+      "loader": "neoforge",
+      "required": true,
+      "file": "sodiumextras-neoforge-1.0.8-1.21.1.jar",
+      "path": "mods/sodiumextras-neoforge-1.0.8-1.21.1.jar",
+      "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/sodiumextras-neoforge-1.0.8-1.21.1.jar",
+      "size": 276988,
+      "md5": "acbf3c92a89bcd595e7c0c668fc7309f",
+      "sha256": "2f9d6ab7f3d968b985f30c083b136466b84d54f4cc9d5f05394c39615aae2f8f",
+      "artifact": {
+        "size": 276988,
+        "MD5": "acbf3c92a89bcd595e7c0c668fc7309f",
+        "path": "mods/sodiumextras-neoforge-1.0.8-1.21.1.jar",
+        "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/sodiumextras-neoforge-1.0.8-1.21.1.jar"
+      }
+    },
+    {
+      "id": "sodiumoptionsapi-neoforge-1.0.10-1.21.1",
+      "name": "sodiumoptionsapi-neoforge-1.0.10-1.21.1.jar",
+      "type": "NeoForgeMod",
+      "loader": "neoforge",
+      "required": true,
+      "file": "sodiumoptionsapi-neoforge-1.0.10-1.21.1.jar",
+      "path": "mods/sodiumoptionsapi-neoforge-1.0.10-1.21.1.jar",
+      "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/sodiumoptionsapi-neoforge-1.0.10-1.21.1.jar",
+      "size": 309122,
+      "md5": "1411af8defb5136119d3cf706d3d9cd8",
+      "sha256": "a6b9114615e2fff97e1a99fbf9fae17b87baacb26b69dde2f423867b5932bc02",
+      "artifact": {
+        "size": 309122,
+        "MD5": "1411af8defb5136119d3cf706d3d9cd8",
+        "path": "mods/sodiumoptionsapi-neoforge-1.0.10-1.21.1.jar",
+        "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/sodiumoptionsapi-neoforge-1.0.10-1.21.1.jar"
+      }
+    },
+    {
+      "id": "sodiumoptionsmodcompat-neoforge-1.0.0-1.21.1",
+      "name": "sodiumoptionsmodcompat-neoforge-1.0.0-1.21.1.jar",
+      "type": "NeoForgeMod",
+      "loader": "neoforge",
+      "required": true,
+      "file": "sodiumoptionsmodcompat-neoforge-1.0.0-1.21.1.jar",
+      "path": "mods/sodiumoptionsmodcompat-neoforge-1.0.0-1.21.1.jar",
+      "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/sodiumoptionsmodcompat-neoforge-1.0.0-1.21.1.jar",
+      "size": 180622,
+      "md5": "f0a54e90b3693afb9eae5d732f08b133",
+      "sha256": "a4eda890c1793d2e414babff209a3ac45a5046095f584a81f82e4ecf9c78ae03",
+      "artifact": {
+        "size": 180622,
+        "MD5": "f0a54e90b3693afb9eae5d732f08b133",
+        "path": "mods/sodiumoptionsmodcompat-neoforge-1.0.0-1.21.1.jar",
+        "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/sodiumoptionsmodcompat-neoforge-1.0.0-1.21.1.jar"
+      }
+    },
+    {
+      "id": "twilightforest-1.21.1-4.8.3345-universal",
+      "name": "twilightforest-1.21.1-4.8.3345-universal.jar",
+      "type": "NeoForgeMod",
+      "loader": "neoforge",
+      "required": true,
+      "file": "twilightforest-1.21.1-4.8.3345-universal.jar",
+      "path": "mods/twilightforest-1.21.1-4.8.3345-universal.jar",
+      "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/twilightforest-1.21.1-4.8.3345-universal.jar",
+      "size": 27154121,
+      "md5": "c1e465c8b2855902368ff4679e1fc2e7",
+      "sha256": "493da16d10210f9f53a3c33b3d8fcb4ae9b14016ee420d753c894562bd9aba35",
+      "artifact": {
+        "size": 27154121,
+        "MD5": "c1e465c8b2855902368ff4679e1fc2e7",
+        "path": "mods/twilightforest-1.21.1-4.8.3345-universal.jar",
+        "url": "https://inin7674.github.io/baeyuni-distribution/files/mods/required/twilightforest-1.21.1-4.8.3345-universal.jar"
+      }
+    },
+    {
+      "id": "complementaryshaders_v4.7.1",
+      "name": "ComplementaryShaders_v4.7.1.zip",
+      "type": "File",
+      "loader": null,
+      "required": false,
+      "file": "ComplementaryShaders_v4.7.1.zip",
+      "path": "shaderpacks/ComplementaryShaders_v4.7.1.zip",
+      "url": "https://inin7674.github.io/baeyuni-distribution/files/shaderpacks/ComplementaryShaders_v4.7.1.zip",
+      "size": 3456096,
+      "md5": "8715784436e158bd0fc5321cca73eb92",
+      "sha256": "284e93ea11d18cd94ad421947e1b740b3237486b986daaa933e52424bc154da6",
+      "artifact": {
+        "size": 3456096,
+        "MD5": "8715784436e158bd0fc5321cca73eb92",
+        "path": "shaderpacks/ComplementaryShaders_v4.7.1.zip",
+        "url": "https://inin7674.github.io/baeyuni-distribution/files/shaderpacks/ComplementaryShaders_v4.7.1.zip"
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "런처 틀 준비 완료",
+      "body": "서버 주소와 모드 목록은 추후 한 번에 추가할 수 있도록 비워두었습니다.",
+      "date": "2026-07-06"
+    }
+  ],
+  "clientDefaults": {
+    "resolution": {
+      "width": 1920,
+      "height": 1080,
+      "fullscreen": false
+    },
+    "preserveUserOptions": true,
+    "preserveFiles": [
+      "options.txt",
+      "servers.dat",
+      "resourcepacks",
+      "shaderpacks",
+      "screenshots",
+      "saves"
+    ]
+  },
+  "baseUrl": "https://inin7674.github.io/baeyuni-distribution/",
+  "generatedAt": "2026-07-06T13:10:27.147Z"
+}
